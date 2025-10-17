@@ -1,0 +1,52 @@
+
+body{
+    background-color: #123;
+}
+
+*{
+    font-family: system-ui ; 
+    text-align: center ; 
+    margin-top: 3px ; 
+    font-weight:500 ;
+}
+.container{
+    border: 1px solid white; 
+    width:70% ;  
+    padding: 30px ;
+    margin:auto ; 
+    margin-top:30px ;  
+    position: relative; 
+    top: 50px; 
+    background: #fff;
+    
+} 
+
+.container input{
+    padding: 20px ; 
+    font-size:x-large ; 
+    outline: none ; 
+} 
+
+.container button{
+    margin-top: 15px ;  
+    padding: 10px; 
+    width: 48% ;
+    border:none ; 
+    border-radius: 5px; 
+    background-color: blue ; 
+    color : #fff  ;  
+    font-size: medium ;
+    cursor: pointer ;  
+    margin-right:-20px ;
+    position: relative; 
+    left: 15px;
+}
+
+.container img{
+    position: relative ; 
+    top: 30px ; 
+    left:90px ;  
+    border: none ; 
+    background-color: inherit ; 
+    cursor: pointer ;
+}
